@@ -232,12 +232,21 @@ function createAppShell(pageKey, title, subtitle, actions = "") {
         </a>
       `).join("")}
     </nav>
-    <aside class="assistant-panel">
-      <p class="muted">Velora AI Assistant</p>
-      <h3>Insight Engine</h3>
-      <div class="insight-bubble">You spent 12% more this week on subscriptions. A smart vault can offset that automatically.</div>
-      <div class="insight-bubble">Unusual activity detected on your blocked London browser. Security Center is ready for review.</div>
-      <div class="insight-bubble">Projected monthly savings opportunity: ${formatMoney("NGN", 15000)}.</div>
+    <aside class="assistant-hub">
+      <div class="assistant-trigger" tabindex="0" role="button" aria-label="Open Velora AI Assistant">
+        <span class="muted">Velora AI Assistant</span>
+        <strong>
+          <span>Insight Engine</span>
+          <span class="meta">Hover</span>
+        </strong>
+      </div>
+      <div class="assistant-panel">
+        <p class="muted">Velora AI Assistant</p>
+        <h3>Insight Engine</h3>
+        <div class="insight-bubble">You spent 12% more this week on subscriptions. A smart vault can offset that automatically.</div>
+        <div class="insight-bubble">Unusual activity detected on your blocked London browser. Security Center is ready for review.</div>
+        <div class="insight-bubble">Projected monthly savings opportunity: ${formatMoney("NGN", 15000)}.</div>
+      </div>
     </aside>
   `;
 }
